@@ -68,6 +68,12 @@
             {%- if og_image is not starting_with(pat="http") and og_image is not starting_with(pat="/") %}
                 {%- set og_image = page.permalink ~ og_image %}
             {%- endif %}
+        {%- elif page.content is containing(pat="youtube-nocookie.com/embed/") %}
+            {%- set og_youtube_id = page.content | split(pat="youtube-nocookie.com/embed/") | nth(n=1) | split(pat="?") | first | split(pat="\"") | first %}
+            {%- set og_image = "https://img.youtube.com/vi/" ~ og_youtube_id ~ "/maxresdefault.jpg" %}
+        {%- elif page.content is containing(pat="youtube.com/embed/") %}
+            {%- set og_youtube_id = page.content | split(pat="youtube.com/embed/") | nth(n=1) | split(pat="?") | first | split(pat="\"") | first %}
+            {%- set og_image = "https://img.youtube.com/vi/" ~ og_youtube_id ~ "/maxresdefault.jpg" %}
         {%- elif config.extra.default_og_image %}
             {%- set og_image = config.extra.default_og_image %}
         {%- endif %}
