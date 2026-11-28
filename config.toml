@@ -34,6 +34,8 @@ page_titles = "combined"
 favicon = "/favicon.png"
 favicon_mimetype = "image/png"
 
+default_og_image = "/michael_1.jpg"
+
 # Self-hosted comment service (blog-comments), mounted under /comments on the
 # home server. For local testing point this at
 # http://127.0.0.1:18080/comments and rebuild the site.

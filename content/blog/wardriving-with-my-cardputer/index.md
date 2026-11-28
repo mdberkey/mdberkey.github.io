@@ -7,6 +7,7 @@ tags = ["cardputer", "ethical-hacking"]
 
 [extra]
 emoticon = ">:}"
+og_image = "wardriving_map.jpg"
 pangram = "https://www.pangram.com/history/f7b34491-f8fd-4332-b4a2-70852c2f3de2?ucc=DCxECsOwBni&utm_source=pangram_share&utm_medium=copy_link"
 +++
 
